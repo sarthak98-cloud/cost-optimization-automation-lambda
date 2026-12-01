@@ -1,19 +1,3 @@
----
-title: Cost Optimization Automation with Lambda
-id: 009701d5
-category: cloud-financial-management
-difficulty: 300
-subject: aws
-services: lambda,trusted-advisor,sns,cloudwatch
-estimated-time: 120 minutes
-recipe-version: 1.3
-requested-by: mzazon
-last-updated: 2025-07-12
-last-reviewed: 2025-07-23
-passed-qa: null
-tags: cost-optimization,automation,lambda,trusted-advisor
-recipe-generator-version: 1.3
----
 
 # Cost Optimization Automation with Lambda
 
